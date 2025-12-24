@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/images/favicon-32x32.png" type="image/x-icon">
+    <title>Newsletter</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/error-styles.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <div id="wrapper">
+    <main id="container">
+
+        <section class="text-container">
+
+            <div class="descri">
+
+                <h1>Stay Updated!</h1>
+                <p>Join 60,000+ products managers receiving monthly updates on:</p>
+                <ul>
+                    <li>Product discovery and building what matters</li>
+                    <li>Measuring to ensure updates are a success</li>
+                    <li>And much more</li>
+                </ul>
+
+            </div>
+
+            <div class="form-container">
+
+                    <form action="">
+
+                        <div class="form-group">
+
+                            <label for="email">Email address</label>
+                            <span class="error-message">Valid email required</span>
+                            <input type="email" name="email"
+                            id="email" placeholder="email@company.com">
+
+                        </div>
+                        
+                        <button type="submit">Subscribe to monthly newsletter</button>
+
+                    </form>
+
+            </div>
+
+        </section>
+
+        <section class="image-container">
+            <img src="assets/images/illustration-sign-up-desktop.svg" alt="">
+        </section>
+
+    </main>
+    </div>
+
+     <div id="success-modal">
+        <div class="success-card">
+            <!-- Icône de succès avec checkmark -->
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+
+            <h1>Thanks for subscribing!</h1>
+            
+            <p>
+                A confirmation email has been sent to 
+                <span id="user-email"></span>. 
+                Please open it and click the button inside to confirm your subscription.
+            </p>
+
+            <button id="dismiss-btn">Dismiss message</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

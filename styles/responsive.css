@@ -1,0 +1,368 @@
+/* ===== RESPONSIVE DESIGN - MEDIA QUERIES ===== */
+
+/* 
+BREAKPOINTS:
+- Mobile: 320px - 480px
+- Tablet Portrait: 481px - 768px
+- Tablet Landscape: 769px - 1024px
+- Desktop: 1025px et plus
+*/
+
+/* ========== DESKTOP (par défaut - déjà défini) ========== */
+/* Les styles de base sont déjà définis dans styles.css */
+
+/* ========== TABLETTE LANDSCAPE (769px - 1024px) ========== */
+@media screen and (max-width: 1024px) {
+    #wrapper #container {
+        width: 85%;
+        padding: 1.5rem;
+    }
+
+    #wrapper #container .descri h1 {
+        font-size: 3rem;
+    }
+
+    #wrapper #container .image-container {
+        width: 45%;
+        margin-left: 2rem;
+    }
+}
+
+/* ========== TABLETTE PORTRAIT (481px - 768px) ========== */
+@media screen and (max-width: 768px) {
+    #wrapper {
+        padding: 2rem 1rem;
+    }
+
+    #wrapper #container {
+        width: 95%;
+        flex-direction: column-reverse;
+        padding: 2rem 1.5rem;
+        border-radius: 15px;
+    }
+
+    #wrapper #container .text-container {
+        width: 100%;
+    }
+
+    #wrapper #container .descri h1 {
+        font-size: 2.5rem;
+    }
+
+    #wrapper #container .descri h1,
+    #wrapper #container .descri p,
+    #wrapper #container .descri ul,
+    #wrapper #container .descri form {
+        margin-top: 1.5rem;
+    }
+
+    #wrapper #container .image-container {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 2rem;
+    }
+
+    #wrapper #container .image-container img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    /* Modal de succès pour tablette */
+    .success-card {
+        padding: 40px;
+        max-width: 400px;
+    }
+
+    .success-card h1 {
+        font-size: 40px;
+    }
+}
+
+/* ========== MOBILE LARGE (481px - 600px) ========== */
+@media screen and (max-width: 600px) {
+    #wrapper {
+        padding: 0;
+        align-items: stretch;
+    }
+
+    #wrapper #container {
+        width: 100%;
+        border-radius: 0;
+        padding: 1.5rem;
+        min-height: 100vh;
+    }
+
+    #wrapper #container .descri h1 {
+        font-size: 2.2rem;
+    }
+
+    #wrapper #container .descri p {
+        font-size: 15px;
+    }
+
+    #wrapper #container .descri li {
+        font-size: 15px;
+        padding-left: 28px;
+    }
+
+    #wrapper #container .descri li::before {
+        width: 18px;
+        height: 18px;
+    }
+
+    #wrapper #container .form-container input[type="email"] {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    #wrapper #container .form-container button {
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    /* Modal de succès pour mobile */
+    .success-card {
+        padding: 30px;
+        max-width: 90%;
+        border-radius: 20px;
+    }
+
+    .success-card h1 {
+        font-size: 36px;
+        margin-bottom: 15px;
+    }
+
+    .success-card p {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .success-icon {
+        width: 55px;
+        height: 55px;
+        margin-bottom: 25px;
+    }
+
+    #dismiss-btn {
+        padding: 18px;
+        font-size: 16px;
+    }
+}
+
+/* ========== MOBILE SMALL (320px - 480px) ========== */
+@media screen and (max-width: 480px) {
+    #wrapper #container {
+        padding: 1rem;
+    }
+
+    #wrapper #container .descri h1 {
+        font-size: 2rem;
+    }
+
+    #wrapper #container .descri h1,
+    #wrapper #container .descri p,
+    #wrapper #container .descri ul,
+    #wrapper #container .descri form {
+        margin-top: 1rem;
+    }
+
+    #wrapper #container .descri p {
+        font-size: 14px;
+    }
+
+    #wrapper #container .descri li {
+        font-size: 14px;
+        padding-left: 25px;
+    }
+
+    #wrapper #container .descri li::before {
+        width: 16px;
+        height: 16px;
+    }
+
+    #wrapper #container .descri ul li:not(:last-child) {
+        margin-bottom: 0.7rem;
+    }
+
+    #wrapper #container .form-container {
+        margin-top: 1.5rem;
+    }
+
+    #wrapper #container .form-container label {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+
+    #wrapper #container .form-container input[type="email"] {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    #wrapper #container .form-container button {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    /* Message d'erreur */
+    .error-message {
+        font-size: 11px;
+    }
+
+    /* Modal de succès pour petit mobile */
+    .success-card {
+        padding: 25px;
+        max-width: 95%;
+    }
+
+    .success-card h1 {
+        font-size: 30px;
+    }
+
+    .success-card p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .success-icon {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 20px;
+    }
+
+    .success-icon svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    #dismiss-btn {
+        padding: 16px;
+        font-size: 15px;
+    }
+}
+
+/* ========== MOBILE EXTRA SMALL (moins de 360px) ========== */
+@media screen and (max-width: 360px) {
+    #wrapper #container .descri h1 {
+        font-size: 1.8rem;
+    }
+
+    #wrapper #container .descri p,
+    #wrapper #container .descri li {
+        font-size: 13px;
+    }
+
+    .success-card h1 {
+        font-size: 26px;
+    }
+
+    .success-card {
+        padding: 20px;
+    }
+}
+
+/* ========== GRAND ÉCRAN (1440px et plus) ========== */
+@media screen and (min-width: 1440px) {
+    #wrapper #container {
+        width: 55%;
+        max-width: 1000px;
+        padding: 2.5rem;
+    }
+
+    #wrapper #container .descri h1 {
+        font-size: 4rem;
+    }
+
+    #wrapper #container .descri p,
+    #wrapper #container .descri li {
+        font-size: 17px;
+    }
+
+    #wrapper #container .form-container input[type="email"],
+    #wrapper #container .form-container button {
+        font-size: 16px;
+    }
+
+    .success-card {
+        max-width: 500px;
+        padding: 60px;
+    }
+
+    .success-card h1 {
+        font-size: 52px;
+    }
+
+    .success-card p {
+        font-size: 16px;
+    }
+}
+
+/* ========== ORIENTATION LANDSCAPE POUR MOBILE ========== */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    #wrapper {
+        padding: 1rem 0;
+    }
+
+    #wrapper #container {
+        min-height: auto;
+        padding: 1rem;
+    }
+
+    #wrapper #container .descri h1 {
+        font-size: 1.8rem;
+    }
+
+    #wrapper #container .descri h1,
+    #wrapper #container .descri p,
+    #wrapper #container .descri ul,
+    #wrapper #container .descri form {
+        margin-top: 0.8rem;
+    }
+
+    #wrapper #container .image-container {
+        margin-bottom: 1rem;
+    }
+
+    .success-card {
+        padding: 20px;
+        max-width: 80%;
+    }
+
+    .success-card h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .success-card p {
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .success-icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 15px;
+    }
+
+    #dismiss-btn {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* ========== ACCESSIBILITÉ - PRÉFÉRENCE POUR ANIMATIONS RÉDUITES ========== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .form-group.error input {
+        animation: none;
+    }
+
+    #success-modal,
+    .success-card {
+        animation: none;
+    }
+}

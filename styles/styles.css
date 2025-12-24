@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+#wrapper {
+  width: 100%;
+  padding: 3rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(235, 18%, 26%);
+}
+#wrapper #container {
+  width: 60%;
+  padding: 2rem 2rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: hsl(0, 0%, 100%);
+}
+#wrapper #container .descri {
+  width: 100%;
+  text-align: justify;
+}
+#wrapper #container .descri h1 {
+  font-size: 3.5rem;
+}
+#wrapper #container .descri ul li:not(:last-child) {
+  margin-bottom: 1rem;
+}
+#wrapper #container .descri h1, #wrapper #container .descri p, #wrapper #container .descri ul, #wrapper #container .descri form {
+  margin-top: 2rem;
+}
+#wrapper #container .image-container {
+  width: 50%;
+  margin-left: 4rem;
+}
+#wrapper #container .image-container img {
+  width: 100%;
+}
+#wrapper #container .form-container {
+  border-radius: 8px;
+  margin-top: 2rem;
+  width: 100%;
+}
+#wrapper #container .form-container .form-group {
+  margin-bottom: 20px;
+}
+#wrapper #container .form-container label {
+  display: block;
+  font-size: 14px;
+  color: hsl(235, 18%, 26%);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+#wrapper #container .form-container input[type=email] {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+#wrapper #container .form-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: hsl(234, 29%, 20%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.descri h1 {
+  color: hsl(234, 29%, 20%);
+  font-weight: 700;
+}
+.descri p {
+  color: hsl(235, 18%, 26%);
+  font-weight: 400;
+  font-size: 16px;
+}
+.descri li {
+  list-style: none;
+  position: relative;
+  padding-left: 30px;
+  color: hsl(235, 18%, 26%);
+  font-weight: 400;
+  font-size: 16px;
+}
+.descri li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0.5px;
+  width: 20px;
+  height: 20px;
+  background: url("../assets/images/icon-list.svg") no-repeat center/contain;
+}
+
+.form-container label {
+  color: hsl(235, 18%, 26%);
+  font-weight: 400;
+  font-size: 16px;
+}/*# sourceMappingURL=styles.css.map */
